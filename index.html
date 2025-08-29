@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batman Portfolio</title>
+
+  <!-- Gotham Bold alternative: Montserrat Bold -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Tailwind CSS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<hr>
+
+  <!-- Popup input nama -->
+  <div id="name-popup" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-describedby="popup-desc"> <div class="popup-content"> <img src="https://wallpaperaccess.com/full/3490119.jpg" alt="Gotham City" class="w-full h-auto rounded-lg mb-4" /> <h2 id="popup-title">Welcome to Gotham City</h2> <p id="popup-desc">Please enter your name to continue</p> <label for="popup-name">Enter your name:</label> <input type="text" id="popup-name" placeholder="Your name" aria-required="true" /> <button id="popup-submit" aria-label="Submit your name">Enter</button> </div> </div>
+  <!-- User Account Interface -->
+  <section id="user-account" class="max-w-sm mx-auto bg-white rounded-lg shadow-md overflow-hidden mt-3 p-6">
+    <div class="flex items-center">
+      <img 
+        src="https://wallpaperaccess.com/full/3490119.jpg" 
+        alt="User  Avatar" 
+        class="w-20 h-20 rounded-full"
+        title="User  Avatar"
+      />
+      <div class="ml-4 flex-1">
+        <h3 id="user-name" class="text-xl font-bold text-gray-800">Guest</h3>
+        <p id="user-email" class="text-gray-600 text-sm">guest@example.com</p>
+      </div>
+      <button id="logout-btn" class="text-white font-semibold py-2 px-6 rounded" aria-label="Logout">
+        Logout
+      </button>
+    </div>
+  </section>
+
+  <header class="main-header">
+    <nav class="flex" role="navigation" aria-label="Main navigation">
+      <a href="#home-page" class="border p-[4px]">Home</a>
+      <a href="#our-profile" class="border p-[4px]">Our Profile</a>
+      <a href="#portfolio" class="border p-[4px]">Portfolio</a>
+      <a href="#message-us" class="border p-[4px]">Message Us</a>
+    </nav>
+  </header>
+
+    <hr />
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Home -->
+    <section id="home-page" class="min-h-[500px] section" tabindex="-1">
+      <header>
+        <h2 class="text-center text-[24px] font-bold py-[16px]">
+          Hi <span id="username"></span>, Welcome to Our Website
+        </h2>
+      </header>
+      <p class="text-center">
+        Batman Company — Where Innovation Meets Justice <br />
+        Leading Gotham City with technology, integrity, and courage. <br />
+        Partner with us to create solutions that protect and empower.<br /><br />
+        At Batman Enterprises, we combine cutting-edge technology with unwavering dedication to safeguard Gotham City. From advanced security solutions to sustainable innovations, we empower heroes and citizens alike to build a safer, brighter tomorrow.<br /> <br />
+        Join us in our mission to innovate, protect, and inspire. Together, we are the guardians of Gotham’s legacy. <br />
+      </p>
+    </section>
+
+  </main>
+
+<hr />
+
+    <!-- Our Profile -->
+    <section id="our-profile" class="min-h-[500px] section" tabindex="-1">
+      <header>
+        <h2 class="text-center text-[24px] font-bold py-[16px]">Our Profile</h2>
+      </header>
+      <div class="profile-container">
+        <article class="profile-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.KA_6dlcabADRDfWpfHClRAHaLG?w=667&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Batman" />
+          <h3>Batman (Bruce Wayne)</h3>
+          <p>The Dark Knight, protector of Gotham City, billionaire philanthropist, and master detective.</p>
+        </article>
+        <article class="profile-card">
+          <img src="https://thafd.bing.com/th/id/OIP.TK-mCdlx-4Fe9j2ccYj3jAHaJb?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Alfred Pennyworth" />
+          <h3>Alfred Pennyworth</h3>
+          <p>Bruce Wayne's loyal butler, confidant, and skilled medic who supports Batman's mission.</p>
+        </article>
+        <article class="profile-card">
+          <img src="https://assets.mycast.io/actor_images/actor-bryan-cranston-977391_large.jpg?1706223425" alt="Commissioner Gordon" />
+          <h3>Commissioner Gordon</h3>
+          <p>Gotham City Police Commissioner and trusted ally of Batman in fighting crime.</p>
+        </article>
+        <article class="profile-card">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.mOGtwK1Nd78FTbV5JQKb-gHaMR?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Justice League" />
+          <h3>Justice League</h3>
+          <p>Batman is a founding member of this superhero organization dedicated to protecting Earth.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="min-h-[500px] section" tabindex="-1">
+      <header>
+        <h2 class="text-center text-[24px] font-bold py-[16px]">Portfolio</h2>
+      </header>
+      <div class="portfolio-container">
+        <div class="portfolio-item">
+          <img src="https://static.vecteezy.com/system/resources/previews/022/460/223/large_2x/a-futuristic-batman-super-car-ai-generative-desktop-background-free-photo.jpg" alt="Batmobile" />
+          <h4>Batmobile</h4>
+          <p>The iconic high-tech vehicle used by Batman for crime fighting and transportation.</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://i.etsystatic.com/13917973/r/il/39163e/1880609308/il_1588xN.1880609308_nv1x.jpg" alt="Batarang" />
+          <h4>Batarang</h4>
+          <p>Batman's signature throwing weapon, designed for precision and versatility.</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://th.bing.com/th/id/R.87e114befe689df6b341b5a653425d6e?rik=u%2bhDgtUeBl6Utw&riu=http%3a%2f%2fwallpapercave.com%2fwp%2f7mTTPmg.jpg&ehk=jXSDYWWK3bj1MQoV6zsztyu3B2aCDqISWNXUn8izC7M%3d&risl=&pid=ImgRaw&r=0" alt="Bat Signal" />
+          <h4>Bat Signal</h4>
+          <p>The spotlight used by Gotham Police to summon Batman in times of need.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Message Us Form -->
+<section id="message-us" class="min-h-[500px] section" tabindex="-1">
+  <header>
+    <h2 class="text-center text-[24px] font-bold py-[16px]">Message Us</h2>
+  </header>
+  <div class="max-w-xl mx-auto p-6 bg-white rounded-lg shadow-md">
+    <form id="messageForm" novalidate>
+      <!-- NAME -->
+      <div class="mb-4">
+        <label for="name" class="block font-semibold">Name *</label>
+        <input 
+          type="text" 
+          id="name" 
+          name="name" 
+          placeholder="Enter 8-12 characters, no special characters"
+          class="w-full border rounded p-2"
+          required 
+          aria-required="true"
+        />
+        <small class="text-gray-500">Name must be 8–12 characters (letters only).</small>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="mb-4">
+        <label for="email" class="block font-semibold">Email *</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="example@mail.com"
+          class="w-full border rounded p-2"
+          required 
+        />
+      </div>
+
+      <!-- BIRTHPLACE -->
+      <div class="mb-4">
+        <label for="birthplace" class="block font-semibold">Place of Birth *</label>
+        <input 
+          type="text" 
+          id="birthplace" 
+          name="birthplace" 
+          placeholder="e.g., Gotham City"
+          class="w-full border rounded p-2"
+          required 
+        />
+      </div>
+
+      <!-- BIRTHDATE -->
+      <div class="mb-4">
+        <label for="birthdate" class="block font-semibold">Date of Birth *</label>
+        <input 
+          type="date" 
+          id="birthdate" 
+          name="birthdate"
+          class="w-full border rounded p-2"
+          required 
+        />
+      </div>
+
+      <!-- GENDER -->
+      <div class="mb-4">
+        <span class="block font-semibold">Gender *</span>
+        <label><input type="radio" name="gender" value="Male" required /> Male</label>
+        <label class="ml-4"><input type="radio" name="gender" value="Female" /> Female</label>
+        <label class="ml-4"><input type="radio" name="gender" value="Other" /> Other</label>
+      </div>
+
+      <!-- COMMENT -->
+      <div class="mb-4">
+        <label for="comment" class="block font-semibold">Comment *</label>
+        <textarea 
+          id="comment" 
+          name="comment" 
+          rows="4" 
+          placeholder="Write your message here..."
+          class="w-full border rounded p-2"
+          required
+        ></textarea>
+      </div>
+
+      <!-- SUBMIT -->
+      <button 
+        type="submit" 
+        class="w-full bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700"
+      >
+        Submit
+      </button>
+    </form>
+
+        <!-- RESULT -->
+    <div id="result" class="mt-6 p-4 border rounded bg-gray-50 hidden">
+      <h3 class="font-bold mb-2">Your Submitted Data:</h3>
+      <ul id="result-list" class="list-disc pl-6 text-gray-700"></ul>
+    </div>
+  </div>
+</section>
+
+
+  <!-- JavaScript External -->
+  <script src="js/script.js"></script>    
+</body>

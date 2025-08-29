@@ -1,0 +1,275 @@
+/* Font Gotham Bold alternative: Montserrat Bold */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+button {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #ddd;
+  background-color: #121212;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 8px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid #444;
+}
+
+.logo svg {
+  width: 50px;
+  height: 50px;
+  filter: drop-shadow(0 0 5px #f0b000);
+  cursor: default;
+}
+
+nav.flex {
+  display: flex;
+  gap: 12px;
+}
+
+nav.flex a {
+  color: #ddd;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav.flex a:hover,
+nav.flex a:focus {
+  background-color: #333;
+  border-color: #f0b000;
+  outline: none;
+}
+
+/* Sections */
+.section {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f0b000;
+}
+
+/* Profile Cards */
+.profile-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.profile-card {
+  background: #222;
+  border-radius: 8px;
+  padding: 16px;
+  width: 220px;
+  box-shadow: 0 0 10px #000;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #f0b000;
+}
+
+.profile-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Portfolio */
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.portfolio-item {
+  background: #222;
+  border-radius: 8px;
+  padding: 16px;
+  width: 220px;
+  box-shadow: 0 0 10px #000;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #f0b000;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Message Us */
+.message-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#message-form {
+  flex: 1 1 320px;
+  background: #222;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  text-align: left;
+}
+
+#message-form label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+#message-form input,
+#message-form select,
+#message-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #555;
+  background: #121212;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+#message-form input:focus,
+#message-form select:focus,
+#message-form textarea:focus {
+  outline: none;
+  border-color: #f0b000;
+  box-shadow: 0 0 5px #f0b000;
+}
+
+#message-form button {
+  background-color: #f0b000;
+  border: none;
+  color: #121212;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#message-form button:hover {
+  background-color: #c18f00;
+}
+
+/* Message output */
+.message-output {
+  flex: 1 1 320px;
+  background: #222;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  color: #f0b000;
+  font-weight: 700;
+  white-space: pre-wrap;
+  min-height: 200px;
+}
+
+/* Popup */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(18, 18, 18, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.popup-content {
+  background: #222;
+  padding: 32px 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #f0b000;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  color: #ddd;
+}
+
+.popup-content h2 {
+  margin-bottom: 20px;
+  color: #f0b000;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.popup-content label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #ddd;
+}
+
+.popup-content input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #121212;
+  color: #ddd;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.popup-content button {
+  background-color: #f0b000;
+  border: none;
+  color: #121212;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.popup-content button:hover {
+  background-color: #c18f00;
+}
